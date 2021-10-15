@@ -3,4 +3,4 @@
 Hello world
 
 ### For more information
-Type here
+[Type here](Contact)
